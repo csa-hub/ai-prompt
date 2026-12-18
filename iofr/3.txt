@@ -1,0 +1,47 @@
+Please review the entire codebase in the root folder IOFR-MOD.
+Create one more role OPS-ADMIN (Operations Administrator). Move User Activity & Engagement and Operations Dashboard functionalities to OPS-ADMIN from ADMIN.
+Please remove Restrictions on Role Assignment. Any user can have Any Role. Make all only relevant necessary changes in the codebase.
+If any changes in database, please add DDL scripts in iofr-ddl.sql and DML scripts in data.sql.
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+
+For admin, create Categories Tab before Departments Tab like Departments.
+After Departments Tab, add Department- Categories Mapping Tab. In this, provide provision for each department mapping with multiple categories month and year wise. Draft, freeze and copy previous functionalities provide to this. In the draft stage allowed to modify.
+For the maker and checker, Instead of mapping the departments allow to map the categories.
+Now checkers are allowed to parameters & configurations for the mapped categories to him for the month and year. Draft, freeze and copy previous functionalities provide to this. Review & validation allowed for the mapped categories to him.
+Now makers are allowed to submit assessment for all the circles for the mapped categories to him for the month and year. for each circle and month and year should be provided separate submit.
+For checkers, additional to reject, validate provide edit & submit functionality for assessment submitted by the maker.
+If any changes in database, please add DDL scripts in iofr-ddl.sql and DML scripts in data.sql.
+Important:  Make all only relevant necessary changes in the codebase. Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+Please make select box drop down beautiful. Important:  Make all only relevant necessary changes in the codebase. Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+For checker has to choose department also while creating configuration. For maker has to choose department also while submitting assessment. If any changes in database, please add DDL scripts in iofr-ddl.sql and DML scripts in data.sql.
+Important:  Make all only relevant necessary changes in the codebase. Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+Any modifications in Categories and Departments, should not effect already created records. If any changes in database, please add DDL scripts in iofr-ddl.sql and DML scripts in data.sql.
+Important:  Make all only relevant necessary changes in the codebase. Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+Any modifications in Categories also, should not effect already created records. If any changes in database, please add DDL scripts in iofr-ddl.sql and DML scripts in data.sql.
+Important:  Make all only relevant necessary changes in the codebase. Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+
+
+For checker has to choose  month and year first, then department and categories. For maker has to choose  month and year first, then department and categories. This is based on the department categories config done for the particular month and year.
+
+Important:  Make all only relevant necessary changes in the codebase. If any changes in database, please add DDL scripts in iofr-ddl.sql and DML scripts in data.sql.  Do not execute any tests or perform any configuration validation.
+
+
+For checker has to choose  month and year first, then department and categories in the review & validations tab. This is based on the department categories config done for the particular month and year.
+
+Important:  Make all only relevant necessary changes in the codebase. If any changes in database, please add DDL scripts in iofr-ddl.sql and DML scripts in data.sql.  Do not execute any tests or perform any configuration validation.
+
+
+Please remove the snapshooting of departments and categories in the entire application.
+
+Important:  Make all only relevant necessary changes in the codebase. If any changes in database, please add DDL scripts in iofr-ddl.sql and DML scripts in data.sql.  Do not execute any tests or perform any configuration validation.
+
+

@@ -1,0 +1,89 @@
+Please review the code base in the root folder IOFR. Upgrade the spring boot version 3.1.5 to 4.1.1 ang make the necessary changes in the code base without effecting actual functionality.
+
+
+Please review the entire codebase in the root folder IOFR and upgrade the Spring Boot version from 3.1.5 to 4.1.1. Make all necessary changes to the codebase to ensure compatibility with Spring Boot 4.1.1 while preserving the existing functionality and behavior of the application.
+
+Please:
+
+Review the existing project structure, dependencies, and configuration.
+
+Upgrade Spring Boot and any related dependencies that require changes.
+
+Identify and update deprecated or incompatible APIs, configurations, and code.
+
+Make the minimum necessary code changes to maintain the existing functionality.
+
+Ensure there are no breaking changes to the application's existing business logic.
+
+Build the project and run the existing tests after the upgrade.
+
+Fix any compilation or test failures caused by the upgrade.
+
+Provide a summary of the changes made and the validation results.
+
+
+Please review the entire codebase in the root folder IOFR and application-dev.yml. change the code h2 in memory database to oracle database. Along with local authentication, please implement ldap authentication also. when envprop: ldap-authentication is false is has to use local authentication, if it true, it has use ldap authentication. Make all necessary changes to the codebase to ensure compatibility and preserving the existing functionality and behavior of the application.
+
+
+Please review the entire codebase in the root IOFR folder, including application-dev.yml.
+
+Change the existing H2 in-memory database configuration to use an Oracle database. In addition to the existing local authentication, implement LDAP authentication. Use LdapTemplate.
+
+The authentication mechanism should be controlled by the envprop: ldap-authentication property:
+
+When ldap-authentication is false, the application must use local authentication.
+
+When ldap-authentication is true, the application must use LDAP authentication.
+
+Make all necessary changes throughout the codebase to support this functionality. Update the required dependencies, configuration files, security configuration, database configuration, authentication logic, and any other affected code.
+
+Ensure that the existing functionality and behavior of the application are preserved. The existing local authentication must continue to work when LDAP authentication is disabled.
+
+Also, identify and update any H2-specific configurations, dependencies, queries, or code that need to be changed for Oracle compatibility.
+
+Please review the entire implementation and make all necessary changes to ensure the application works correctly with the Oracle database and supports both local and LDAP authentication based on the ldap-authentication configuration.
+
+Do not make unnecessary changes to unrelated functionality.
+
+Instead of GenerationType.IDENTITY use GenerationType.SEQUENCE strategy.
+
+
+
+    @GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "emp_seq_gen")
+    @SequenceGenerator(
+        name = "emp_seq_gen", 
+        sequenceName = "EMPLOYEE_SEQ", // The exact name of the sequence in Oracle
+        allocationSize = 1             // Controls how Hibernate increments the sequence
+    )
+
+
+@GeneratedValue(strategy = GenerationType.IDENTITY);
+
+Please review the entire codebase in the root IOFR folder. correct data seeding script data.sql
+
+
+Please review the entire codebase in the root folder IOFR. In user management, only the user with circle_code is CC allowed to assign CHECKER, VIEWER, ADMIN Roles. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+Assigned Role 
+
+Please review the entire codebase in the root folder IOFR. In the user management module, only users with circle_code set to CC should be allowed to assign the CHECKER, VIEWER, and ADMIN roles.
+
+Make only the necessary changes relevant to this requirement, while preserving the existing functionality and behavior of the application.
+
+In Assigned Role dropdown only allowed roles only shown
+
+In the Assigned Role dropdown, only the roles that the user is authorized to assign should be displayed.
+
+In the Assigned Role dropdown, if only one role that the user is authorized to assign, it should fixed and disabled like Circle Allocation drop down.
+
+In the update role functionality, based on the role that the user is authorized to assign, it should display Circle Allocation or Department Association drop downs. In case of MAKER role it should display Circle Allocation,  for CHECKER, VIEWER, ADMIN Roles it should display Department Association
+
+In the Update Role functionality, the Circle Allocation or Department Association dropdowns should be displayed based on the role that the user is authorized to assign.
+
+users with circle_code set to CC should not be allowed to assign the MAKER role
+
+
+
+
+Please review the entire codebase in the root folder IOFR. Currently, Checkers and Viewers can be assigned to only one department. The application should be updated to allow them to be assigned to multiple departments. Please make the necessary changes throughout the entire application.
+

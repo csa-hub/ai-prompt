@@ -1,0 +1,68 @@
+Please review the entire codebase in the root folder IOFR-MOD.
+
+For admin while creating department-categories mapping, he choose month and year first, then department.
+
+For checker while creating configuration, he choose month and year first, then department, then category from department-categories mapping.
+
+For maker while submitting assessment, he choose month and year first, then department, then category from department-categories mapping for each circle.
+
+Important:  Make all only relevant necessary changes in the codebase. Do not execute any tests or perform any configuration validation.
+
+
+
+
+
+For checker has to choose  month and year first, then department and categories while creating configuration. For maker has to choose  month and year first, then department and categories and circle also while submitting assessment. This is based on the department-categories mapping done for the particular month and year.
+
+Important:  Make all only relevant necessary changes in the codebase. Do not execute any tests or perform any configuration validation.
+
+Please review the entire codebase in the root folder IOFR-MOD_OLD.Please create data seeding scripting with sample data and save the file in iofr-db folder as iofr-data.sql. Please find the below  departments, circles.
+
+INSERT INTO DEPARTMENT (ID, NAME, DESCRIPTION, CREATED_BY, CREATED_DATE, CREATED_CLIENT_IP, LAST_MODIFIED_BY, LAST_MODIFIED_DATE, LAST_MODIFIED_CLIENT_IP)
+  VALUES (1, 'ORMD', 'Operations Risk Management Department',    'system', CURRENT_TIMESTAMP, '127.0.0.1', 'system', CURRENT_TIMESTAMP, '127.0.0.1');
+INSERT INTO DEPARTMENT (ID, NAME, DESCRIPTION, CREATED_BY, CREATED_DATE, CREATED_CLIENT_IP, LAST_MODIFIED_BY, LAST_MODIFIED_DATE, LAST_MODIFIED_CLIENT_IP)
+  VALUES (2, 'FPMD', 'Fraud Prevention & Monitoring Department', 'system', CURRENT_TIMESTAMP, '127.0.0.1', 'system', CURRENT_TIMESTAMP, '127.0.0.1');
+
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'CC','corp.ad.sbi','CORPORATE CENTRE','CORPORATE CENTRE');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03976','hyd.ad.sbi','HYDERABAD','HYDERABAD');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'61020','and.ad.sbi','AMARAVATI','AMARAVATI');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'07704','ban.ad.sbi','BENGALURU','BENGALURU');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'61263','mum.ad.sbi','MUMBAI-METRO','MUMBAI-METRO');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03977','bho.ad.sbi','BHOPAL','BHOPAL');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03980','bhu.ad.sbi','BHUBANESWAR','BHUBANESWAR');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'05788','cha.ad.sbi','CHANDIGARH','CHANDIGARH');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03972','che.ad.sbi','CHENNAI','CHENNAI');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03975','ahm.ad.sbi','AHMEDABAD','AHMEDABAD');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'06939','guw.ad.sbi','GUWAHATI','GUWAHATI');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'31331','jai.ad.sbi','JAIPUR','JAIPUR');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03970','kol.ad.sbi','KOLKATA','KOLKATA');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03974','luc.ad.sbi','LUCKNOW','LUCKNOW');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03971','mah.ad.sbi','MAHARASHTRA','MAHARASHTRA');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03973','del.ad.sbi','NEW DELHI','NEW DELHI');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03978','pat.ad.sbi','PATNA','PATNA');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'04282','ker.ad.sbi','THIRUVANANTHAPURAM','THIRUVANANTHAPURAM');
+
+Create all types of users. Create Makers for all the circles. User name is 7 digit number start with 6 and for full name use Indian names. Admin user name is 6692370 and full name is Mallesh Adicherla.
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+Categories are different for different departments.
+For example, KRI category in the ORMD department is different from  KRI category in the FPMD department.
+Important:  Make all only relevant necessary changes in the codebase. If any changes in database, please update DDL scripts in iofr-ddl.sql and DML scripts in iofr-data.sql.  Do not execute any tests or perform any configuration validation.
+
+
+Please review the entire codebase in the root folder IOFR-MOD.
+
+From the DEPT_CONFIG_CATEGORY, the checker is allowed create configuration by choosing month and year first, then department, then category. the maker is allowed to submit assessment by choosing month and year first, then department, then category for each circle.
+
+Important:  Make all only relevant necessary changes in the entire codebase. Do not execute any tests or perform any configuration validation.
+
+
+Please review the entire codebase in the root folder IOFR-MOD.
+For checker has to choose department also while creating configuration. For maker has to choose department also while submitting assessment.
+Important:  Make all only relevant necessary changes in the codebase. Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+
+
+

@@ -1,0 +1,359 @@
+Please review the entire codebase in the root folder IOFR. for admin add two more tabs additional to Departments, User Management, Score Dashboard are User Activity & Engagement and Operations Dashboard.
+
+In User Activity & Engagement add the following Metrics
+1. Total Registered Users
+2. Total Active Users
+3. Total Role Active Users
+4. Daily Active Users (Unique)
+5. Monthly Active Users (Unique)
+6. Total Login Count
+7. Total Unique Login Users
+8. Failed Login Attempts
+9. New User Registrations
+10. Currently Active Login Users
+
+
+In Operations Dashboard add the following Metrics
+
+1. Total Number of Visited Users
+2. Total Number of Visited Users Today
+3. Application up time
+4. Application up time percentage
+5. Session Count
+6. Average Session Duration
+7. Maximum Number of Session Count Till Date
+8. JVM Usage Metrics
+
+
+For User Activity & Engagement Metrics, Please provide drilldowns for each metric and provide download excel and pdf download functionality.
+
+For these two functionalities, please design the database tables as very professional and it should capture minute details also. do not make any changes in existing tables.
+Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+
+
+
+If the user logged out or idle more than the allowed period also showing as active session. Please handle it properly.
+
+In the Operations Dashboard, the JVM Usage & Runtime Telemetry details are missing from the generated PDF report.
+
+In User Activity & Engagement:
+
+In the generated Excel report, the User Distribution by Circle details are missing.
+In the generated PDF report, both User Distribution by Role and User Distribution by Circle details are missing.
+
+
+Please review the entire codebase in the root folder IOFR. Instead of hard delete operations, please use soft delete, IS_ACTIVE field. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+
+Please review the entire codebase in the root folder named IOFR. Replace all hard delete operations with soft delete functionality using the IS_ACTIVE field.
+
+Make only the necessary changes throughout the codebase while preserving the application's existing functionality and behavior. Ensure that all relevant queries and operations correctly handle inactive records.
+
+Avoid unnecessary code modifications, and maintain the existing coding standards and application logic.
+
+
+The soft delete functionalities not handled properly. please verify and Make all only relevant necessary changes in the codebase.
+
+The soft delete functionality has not been implemented correctly. Please thoroughly review and verify the entire codebase to identify and fix all issues related to soft delete operations. Make only the relevant and necessary changes throughout the codebase. Preserve the application's existing functionality, business logic, and behavior. Avoid unnecessary code modifications or changes to unrelated modules.
+
+
+Please review the entire codebase in the root folder IOFR. Replace all hard delete operations with soft delete functionality. Please ensure to consider all cascade effects, foreign key and referential integrity constraints and unique key constraints. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+Please review the entire codebase in the root folder IOFR. Instead of hard delete operations, please use soft delete operations. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+Please review the entire codebase in the root folder IOFR. Instead of hard delete operations, please use soft delete operations. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application. Even mimic the cascade effects, referential integrity constraints and unique constraints also. Enable soft delete & audit fields for the join table USER_ROLE_DEPARTMENT.
+
+
+Please review the entire codebase in the root folder (IOFR) and replace all hard-delete operations with soft-delete operations.  Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application. Ensure that soft deletes also replicate the existing cascade effects and maintain referential integrity and unique constraints. Additionally, enable soft deletion and audit fields for the USER_ROLE_DEPARTMENT join table, ensuring that its existing relationships and functionality remain intact.
+
+Please review the entire codebase in the root folder IOFR. for admin in the Departments tab, remove delete functionality and implement edit/update functionality. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+Remove isDeleted from Department entity and Make all only relevant necessary changes in the codebase.
+
+
+Please review the entire codebase in the root folder IOFR and enable Spring Data Envers in the application for auditing purposes. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+
+
+Please review the entire codebase in the root folder IOFR. tailwind css using the import @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap'); in index.css. instead accessing from internet please download it npm install in node modules and use it.  Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+
+
+Please review the entire codebase in the root folder (IOFR). Currently, Roboto is imported in index.css using the following Google Fonts URL: @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+Instead of loading the font from an external URL, install the Roboto font package locally using npm and configure the application to load it from node_modules.
+
+Please make only the relevant and necessary changes throughout the codebase while preserving all existing application functionality, behavior, UI, and styling. Avoid unnecessary modifications to unrelated files or components.
+
+Please review the entire codebase in the root folder IOFR. In Spring Data Envers, additional to REV, REVSTAMP please add REVBY field. REVSTAMP must be LocalDateTime. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application.
+
+
+Please review the entire codebase in the root folder IOFR. correct the EnversAuditingIntegrationTest.java, iofr-ddl.sql and data.sql. Do not make any changes in other files and do not create any new files.
+
+Please review the entire codebase in the root folder IOFR. Prepare SIT test cases and save in the folder sit-test-cases and prepared sit exit report save in the same folder.
+
+
+Please review the entire codebase in the root folder IOFR. Prepare comprehensive SIT test cases and an SIT Exit Report, and save both deliverables in the iofr-sit folder.
+
+
+Please review the entire codebase in the root folder IOFR. the Uptime Percentage is showing wrong. Please verify and fix it.
+
+
+
+Please review the entire codebase in the root folder IOFR. for Range Parameters, The maker should be allowed to enter values only within the configured range limits. Enable online validation to ensure that any value entered outside the permitted ranges is rejected, with an appropriate validation error message displaying the allowed limits.
+
+Example:
+
+Configured range limits:
+
+3–9
+15–20
+25–90
+
+Expected Behaviour:
+
+If the maker enters 2, 13, 21, or 100, the system should not allow the entry, as these values fall outside the configured ranges.
+If the maker enters 4 or 19, the system should allow the entry, as these values fall within the configured ranges.
+
+The system should validate the entered value in real time and display an appropriate error message whenever the value falls outside the permitted ranges.
+
+
+
+Please review the entire codebase in the root folder IOFR. Please implement proper inline input validations with proper validation error messages for the entire application including server side validations.
+
+Please review the entire codebase in the IOFR root folder and implement comprehensive inline input validations with clear, meaningful error messages throughout the application. Ensure that all validations are implemented on both the frontend and backend (server side) to maintain data integrity, consistency, and a seamless user experience.
+
+
+Please review the entire codebase in the root folder IOFR. Please create nginx configuration for the iofr frontend application to deploy in production environment. Create iofr.conf separately and include into nginx.conf. the generated files save in the nginx-config folder. the nginx version is 1.30 and server OS is redhat Linux 9.8. Please avoid testing.
+
+
+Please review the entire codebase located in the root folder IOFR and create an Nginx configuration for the IOFR frontend application for production deployment.
+
+Create the following two separate configuration files inside a folder named nginx-config:
+
+iofr.conf – Application-specific Nginx configuration.
+nginx.conf – Main Nginx configuration that includes iofr.conf.
+
+Environment details:
+
+Nginx version: 1.30
+Operating System: Red Hat Enterprise Linux 9.8
+Deployment environment: Production
+
+Please ensure that the configuration follows production best practices and is compatible with the specified Nginx version and operating system.
+
+Important: Do not execute any tests or perform configuration validation. Only review the codebase, generate the configuration files, and save them in the nginx-config folder.
+
+
+for frontend logs create separate file for each client IP address. Important: Do not execute any tests or perform configuration validation. Only review the codebase, generate the configuration files, and save them in the nginx-config folder.
+
+Please review the entire codebase in the root folder IOFR. Please add Author Mallesh Adicherla in all code files and configuration files. Important: Do not execute any tests or perform configuration validation.
+
+Please review the entire codebase in the root folder IOFR. Add Author: Mallesh Adicherla to all source code and configuration files.
+
+Important: Do not execute any tests or perform any configuration validation.
+
+
+Please review the entire codebase in the root folder IOFR. generate beautiful detailed user manual for the application with screenshots in html. Provide detailed role wise functionalities. And reports are also added as screenshots. In the html provide print and download buttons. When click on the download button, it has to generate a pdf of the user manual completely. Save the html file in the user manual folder. Important: Do not execute any tests or perform any configuration validation.
+
+Please review the entire codebase in the root folder named IOFR and create a comprehensive, detailed, and professionally designed HTML user manual for the application.
+
+The manual should include:
+
+Complete Application Documentation: Review the entire codebase and document all application modules, features, functionalities, and workflows.
+Role-Based Functionalities: Provide detailed documentation of the functionalities, permissions, and operations available to each user role.
+Screenshots: Include relevant application screenshots for each module, screen, and workflow. Also, include screenshots of all available reports.
+User-Friendly Design: Create a visually appealing HTML manual with a professional layout, table of contents, clear navigation, and step-by-step instructions.
+Print and Download Options: Include Print and Download PDF buttons. When the user clicks the Download PDF button, it should generate and download a complete PDF version of the user manual, including all content and screenshots.
+File Location: Save the final HTML file in the user-manual folder within the IOFR root directory.
+Important Instructions:
+
+Do not execute any tests.
+Do not perform any configuration validation.
+Focus exclusively on reviewing the codebase and preparing the user manual.
+
+
+
+Please review the entire codebase in the root folder IOFR. Generate beautiful detailed Presentation for the application highlights with screenshots in html. In the html provide print and download buttons. When click on the download button, it has to generate pdf of the presentation. Save the html file in the application-highlights folder. Important: Do not execute any tests or perform any configuration validation.
+
+
+
+Analyze the entire application by reviewing the source code in the root folder IOFR and running the application. Generate a complete User Manual documenting only the application's functionalities.
+
+Instructions:
+
+1. Explore all application modules, screens, menus, pages, forms, buttons, and user workflows.
+2. Run the application and navigate through each module to understand the actual functionality.
+3. Capture screenshots of important screens and user workflows from the running application.
+4. Explain each functionality step by step from an end-user perspective.
+5. Include screen descriptions, field descriptions, button actions, validations, and expected outcomes.
+6. Cover all user roles and their accessible functionalities, wherever applicable.
+7. Include screenshots at appropriate places with captions.
+8. Organize the manual module-wise with a table of contents.
+9. Use simple, professional language that non-technical users can understand.
+10. Do not include source code, technical architecture, database details, APIs, deployment instructions, or developer documentation.
+11. Do not assume or invent functionality. Document only features verified from the running application and source code
+12. login credentials provided in the login-credentials.txt file.
+
+Output: Generate a professionally and beautifully formatted User Manual in html, with embedded screenshots. Include Print and Download PDF buttons. When the user clicks the Download PDF button, it should generate and download a complete PDF version of the user manual, including all content and screenshots.
+
+Save the final document as "Application_User_Manual.html" in the "documentation" folder. Do not modify existing application source code or configuration files.
+
+Please add Author: Mallesh Adicherla along with department name as Dept. of Software Factory in the user manual and align the content in the pages properly.
+
+
+Generate professionally and beautifully formatted presentation for the User Manual in html and pdf, with embedded screenshots. 
+File Location: Save the final HTML file and pdf in the presentation folder within the IOFR root directory.
+
+
+Please review the entire codebase in the root folder IOFR. Please implement professional and beautiful spinner. proper inline input validations with proper validation error messages for the entire application including server side validations. Make all only relevant necessary changes in the codebase and preserving the existing functionality and behavior of the application. Do not execute any tests or perform any configuration validation.
+
+In the IOFR_User_Manual_Presentation.pdf, for 
+
+PLATFORM RELEASE
+IOFR v2.4.0
+React 19 + Spring Boot 3
+
+Change to 
+
+PLATFORM RELEASE
+IOFR v1.0
+React 19 + Spring Boot 4 + Oracle 26ai
+
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+Please review the entire codebase in the root folder IOFR. Please generate UAT test cases for the application in HTML and PDF and save in uat-test-cases folder. Do not make any changes in the application. Do not execute any tests or perform any configuration validation.
+
+
+Generate professionally and beautifully formatted presentation for the below mentioned Application Highlights and Advanced Features in html and pdf. 
+File Location: Save the final HTML file and pdf in the application-highlights folder within the IOFR root directory.
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+Application Highlights and Advanced Features
+
+1. App Tracking: Comprehensive application tracking covering backend processes, along with user activity and operational tracking at the UI level, inspired by Apple's device ecosystem.
+
+2. Simple & User-Friendly Frontend Design: A clean, simple, and intuitive frontend application design, with most complex business logic and functionalities implemented at the backend to minimize end-user confusion. Inspired by Apple's proprietary applications.
+
+3. Advanced Authentication & Authorization: Implementation of dual-token-based authentication and authorization mechanism integrated with Session ID management and automatic session refresh.
+
+4. Automatic User Database Creation: Automated user database creation and provisioning.
+
+5. Operations Control Centre: Centralized control centre for managing and monitoring application operations.
+
+6. User Activity & Engagement Monitoring: Comprehensive monitoring of user activities, interactions, and engagement across the application.
+
+7. 100% Application Auditing: Comprehensive application-wide auditing implemented using multiple advanced auditing frameworks.
+
+8. Comprehensive User Activity Tracking: Capturing and tracking all user activities and interactions across the application.
+
+9. 100% Soft Delete Implementation: Soft-delete functionality implemented across the application to preserve historical data and prevent permanent data loss.
+
+10. Dynamic System: Designed and implemented highly dynamic architecture to accommodate all types of circle-ranking systems. No business parameters or values are hardcoded, ensuring maximum flexibility and adaptability.
+
+11. Latest Technology Stack: Developed using the latest versions of modern technologies, including React 19, Spring Boot 4, and Oracle Database 26ai.
+
+12. Security-Focused Technology Selection: To strengthen application security, unauthorized third-party libraries and technologies have been avoided.
+
+13. Customized Application & Server Configuration: Application and server configurations have been customized in accordance with industry standards and best practices and specific application requirements, ensuring ease of deployment, maintenance, and management.
+
+14. Comprehensive Dashboard Reporting: Every dashboard functionality is supported by downloadable reports in both PDF and Excel documents.
+
+15. Programming Based Application Documentation: Except for the Solution Architecture Document, all application-related documents are generated programmatically, making them easier to maintain, update, and upgrade whenever modifications or new requirements arise.  Mermaid and LaTeX are used for generating diagrams, technical representations, and documentation.
+
+
+
+
+Instead of giving detailed explanation, just prepare maximum of 4 slides only with the content which i have shared.
+File Location: Save the final HTML file and pdf in the application-highlights-lite folder within the IOFR root directory. please do not delete/modify previously generated. 
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+Instead of Side by Side, give the features one after other, and do not give summary and summerly headings, the feature name must be the heading. Highlight the keywords in the features description. Increase the font size. just prepare maximum of 6 slides only with the content which i have shared.
+File Location: Save the final HTML file and pdf in the application-highlights-features folder within the IOFR root directory. please do not delete/modify previously generated. 
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+Instead of highlight the keywords in the feature description, highlight complete feature description. Add title/front page to the presentation. Just prepare maximum of 6 slides only with the content which i have shared.
+File Location: Save the final HTML file and pdf in the application-title folder within the IOFR root directory. please do not delete/modify previously generated. 
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+
+Please review the entire codebase in the root folder IOFR. 
+
+Generate professionally and beautifully formatted presentation for the below mentioned Application Highlights and Advanced Features in html and pdf. follow color theme & design from user manual in documentation folder.
+File Location: Save the final HTML file and pdf in the application-highlights folder within the IOFR root directory.
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+Application Highlights and Advanced Features
+
+1. App Tracking: Comprehensive backend application tracking, along with UI-level user activity and operational tracking, capturing all user activities across the application.
+
+2. Simple & User-Friendly Frontend Design: Simple and easy-to-use frontend design, with most complex business logic and functionalities implemented at the backend to avoid confusion and provide a seamless user experience.
+
+3. Advanced Authentication & Authorization: Implementation of secure dual-token-based authentication and authorization mechanism integrated with Session ID management and automatic session refresh.
+
+4. Automatic Application User Base Creation: Automated user base creation and provisioning.
+
+5. Operations Control Centre: Centralized control centre for managing and monitoring application operations.
+
+6. User Activity & Engagement Monitoring: Comprehensive monitoring of user activities, interactions, and engagement across the application.
+
+7. 100% Application Auditing: Comprehensive application-wide auditing implemented using multiple advanced auditing frameworks.
+
+8. 100% Soft Delete Implementation: Soft-delete functionality implemented across the entire application to preserve historical data and prevent permanent data loss.
+
+9. Dynamic System: Designed and implemented highly dynamic architecture to accommodate all types of circle-ranking systems. No business parameters or values are hardcoded, ensuring maximum flexibility and adaptability.
+
+10. Latest Technology Stack: Developed using the latest versions of modern technologies, including React 19, Spring Boot 4, and Oracle Database 26ai.
+
+11. Security-Focused Technology Selection: To strengthen application security, unauthorized third-party libraries and technologies have been avoided.
+
+12. Comprehensive Dashboard Reporting: Every dashboard functionality is supported by downloadable reports in both PDF and Excel documents.
+
+
+Made the presentation more professional and attractive with SBI YONO colors Theme. Generate only two files (one html and one pdf). 
+
+
+Instead of giving detailed explanation, just prepare maximum of 6 slides only with the content which i have shared. give the features one after other, the feature name must be the heading.
+File Location: Save the final HTML file and pdf in the application-highlights-lite folder within the IOFR root directory. please do not delete/modify previously generated. 
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+Please review the entire codebase in the folder iofr-be, correct the AuthServiceImplTest and DepartmentConfigServiceSoftDeleteTest
+
+
+Please review the entire codebase in the root folder IOFR. Please create data seeding scripting with sample data and save the file in iofr-db folder as iofr-data.sql. Please find the below  departments, circles.
+
+INSERT INTO DEPARTMENT (ID, NAME, DESCRIPTION, CREATED_BY, CREATED_DATE, CREATED_CLIENT_IP, LAST_MODIFIED_BY, LAST_MODIFIED_DATE, LAST_MODIFIED_CLIENT_IP)
+  VALUES (1, 'ORMD', 'Operations Risk Management Department',    'system', CURRENT_TIMESTAMP, '127.0.0.1', 'system', CURRENT_TIMESTAMP, '127.0.0.1');
+INSERT INTO DEPARTMENT (ID, NAME, DESCRIPTION, CREATED_BY, CREATED_DATE, CREATED_CLIENT_IP, LAST_MODIFIED_BY, LAST_MODIFIED_DATE, LAST_MODIFIED_CLIENT_IP)
+  VALUES (2, 'OFMD', 'Operations Finance Management Department', 'system', CURRENT_TIMESTAMP, '127.0.0.1', 'system', CURRENT_TIMESTAMP, '127.0.0.1');
+
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'CC','corp.ad.sbi','CORPORATE CENTRE','CORPORATE CENTRE');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03976','hyd.ad.sbi','HYDERABAD','HYDERABAD');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'61020','and.ad.sbi','AMARAVATI','AMARAVATI');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'07704','ban.ad.sbi','BENGALURU','BENGALURU');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'61263','mum.ad.sbi','MUMBAI-METRO','MUMBAI-METRO');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03977','bho.ad.sbi','BHOPAL','BHOPAL');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03980','bhu.ad.sbi','BHUBANESWAR','BHUBANESWAR');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'05788','cha.ad.sbi','CHANDIGARH','CHANDIGARH');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03972','che.ad.sbi','CHENNAI','CHENNAI');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03975','ahm.ad.sbi','AHMEDABAD','AHMEDABAD');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'06939','guw.ad.sbi','GUWAHATI','GUWAHATI');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'31331','jai.ad.sbi','JAIPUR','JAIPUR');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03970','kol.ad.sbi','KOLKATA','KOLKATA');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03974','luc.ad.sbi','LUCKNOW','LUCKNOW');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03971','mah.ad.sbi','MAHARASHTRA','MAHARASHTRA');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03973','del.ad.sbi','NEW DELHI','NEW DELHI');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'03978','pat.ad.sbi','PATNA','PATNA');
+Insert into CIRCLE (IS_ACTIVE,CODE,CIRCLE_DOMAIN,DESCRIPTION,NAME) values (1,'04282','ker.ad.sbi','THIRUVANANTHAPURAM','THIRUVANANTHAPURAM');
+
+Create all types of users. Create Makers for all the circles. User name is 7 digit number start with 6 and for full name use Indian names. Admin user name is 6692370 and full name is Mallesh Adicherla.
+Important: Do not make any other changes.  Do not execute any tests or perform any configuration validation.
+
+
+
+
+
+
